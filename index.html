@@ -1,0 +1,1280 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>اختبار المعلومات العامة (100 سؤال)</title>
+    <style>
+        /* === بداية كود التنسيق CSS === */
+        body {
+            font-family: 'Cairo', sans-serif; /* استخدام خط مناسب للغة العربية */
+            background-color: #f0f4f8;
+            color: #333;
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+        }
+
+        .quiz-container {
+            background-color: #ffffff;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            width: 100%;
+            max-width: 800px;
+            padding: 30px;
+        }
+
+        h1 {
+            color: #2c3e50;
+            text-align: center;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 15px;
+            margin-bottom: 30px;
+        }
+
+        .question-block {
+            margin-bottom: 25px;
+            padding-bottom: 15px;
+            border-bottom: 1px solid #ecf0f1;
+        }
+
+        .question-block:last-of-type {
+            border-bottom: none;
+        }
+
+        .question-text {
+            font-size: 1.2em;
+            font-weight: bold;
+            margin-bottom: 15px;
+            color: #34495e;
+        }
+
+        .options label {
+            display: block;
+            background-color: #f9f9f9;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            padding: 12px;
+            margin-bottom: 8px;
+            cursor: pointer;
+            transition: background-color 0.3s, border-color 0.3s;
+        }
+
+        .options label:hover {
+            background-color: #ecf0f1;
+            border-color: #bdc3c7;
+        }
+
+        .options input[type="radio"] {
+            margin-left: 10px; /* في العربي يكون يمين */
+        }
+        
+        /* لتغيير لون الاختيار عند تحديده */
+        .options input[type="radio"]:checked + span {
+            font-weight: bold;
+            color: #3498db;
+        }
+
+        .submit-btn {
+            display: block;
+            width: 100%;
+            padding: 15px;
+            font-size: 1.3em;
+            font-weight: bold;
+            color: #fff;
+            background-color: #3498db;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+            margin-top: 30px;
+        }
+
+        .submit-btn:hover {
+            background-color: #2980b9;
+        }
+
+        #result {
+            text-align: center;
+            font-size: 1.5em;
+            font-weight: bold;
+            margin-top: 20px;
+            padding: 20px;
+            border-radius: 5px;
+        }
+        /* === نهاية كود التنسيق CSS === */
+    </style>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="quiz-container">
+        <h1>اختبار المعلومات العامة (100 سؤال)</h1>
+        
+        <form id="quiz-form">
+
+            <div class="question-block">
+                <p class="question-text">1. ما هي عاصمة فرنسا؟</p>
+                <div class="options">
+                    <label><input type="radio" name="q1" value="a"> <span>برلين</span></label>
+                    <label><input type="radio" name="q1" value="b"> <span>مدريد</span></label>
+                    <label><input type="radio" name="q1" value="c"> <span>باريس</span></label>
+                    <label><input type="radio" name="q1" value="d"> <span>روما</span></label>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <p class="question-text">2. أي كوكب يُعرف بالكوكب الأحمر؟</p>
+                <div class="options">
+                    <label><input type="radio" name="q2" value="a"> <span>الأرض</span></label>
+                    <label><input type="radio" name="q2" value="b"> <span>المريخ</span></label>
+                    <label><input type="radio" name="q2" value="c"> <span>المشترى</span></label>
+                    <label><input type="radio" name="q2" value="d"> <span>زحل</span></label>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <p class="question-text">3. ما هو أكبر محيط في العالم؟</p>
+                <div class="options">
+                    <label><input type="radio" name="q3" value="a"> <span>المحيط الأطلسي</span></label>
+                    <label><input type="radio" name="q3" value="b"> <span>المحيط الهندي</span></label>
+                    <label><input type="radio" name="q3" value="c"> <span>المحيط المتجمد الشمالي</span></label>
+                    <label><input type="radio" name="q3" value="d"> <span>المحيط الهادئ</span></label>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <p class="question-text">4. من هو مخترع المصباح الكهربائي؟</p>
+                <div class="options">
+                    <label><input type="radio" name="q4" value="a"> <span>توماس إديسون</span></label>
+                    <label><input type="radio" name="q4" value="b"> <span>ألكسندر جراهام بيل</span></label>
+                    <label><input type="radio" name="q4" value="c"> <span>إسحاق نيوتن</span></label>
+                    <label><input type="radio" name="q4" value="d"> <span>ألبرت أينشتاين</span></label>
+                </div>
+            </div>
+            
+            <div class="question-block">
+                <p class="question-text">5. ما هو أطول نهر في العالم؟</p>
+                <div class="options">
+                    <label><input type="radio" name="q5" value="a"> <span>نهر النيل</span></label>
+                    <label><input type="radio" name="q5" value="b"> <span>نهر الأمازون</span></label>
+                    <label><input type="radio" name="q5" value="c"> <span>نهر المسيسيبي</span></label>
+                    <label><input type="radio" name="q5" value="d"> <span>نهر اليانغتسي</span></label>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <p class="question-text">6. ما هي أعلى قمة جبلية في العالم؟</p>
+                <div class="options">
+                    <label><input type="radio" name="q6" value="a"> <span>جبل كليمنجارو</span></label>
+                    <label><input type="radio" name="q6" value="b"> <span>جبل إفرست</span></label>
+                    <label><input type="radio" name="q6" value="c"> <span>جبل K2</span></label>
+                    <label><input type="radio" name="q6" value="d"> <span>جبل مون بلان</span></label>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <p class="question-text">7. ما هي عاصمة اليابان؟</p>
+                <div class="options">
+                    <label><input type="radio" name="q7" value="a"> <span>بكين</span></label>
+                    <label><input type="radio" name="q7" value="b"> <span>سيول</span></label>
+                    <label><input type="radio" name="q7" value="c"> <span>أوساكا</span></label>
+                    <label><input type="radio" name="q7" value="d"> <span>طوكيو</span></label>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <p class="question-text">8. ما هي أكبر صحراء في العالم (تشمل الصحاري الباردة)؟</p>
+                <div class="options">
+                    <label><input type="radio" name="q8" value="a"> <span>الصحراء الكبرى</span></label>
+                    <label><input type="radio" name="q8" value="b"> <span>الصحراء العربية</span></label>
+                    <label><input type="radio" name="q8" value="c"> <span>القارة القطبية الجنوبية (أنتاركتيكا)</span></label>
+                    <label><input type="radio" name="q8" value="d"> <span>صحراء جوبي</span></label>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <p class="question-text">9. ما هي الدولة التي تحتوي على أكبر عدد من الأهرامات؟</p>
+                <div class="options">
+                    <label><input type="radio" name="q9" value="a"> <span>مصر</span></label>
+                    <label><input type="radio" name="q9" value="b"> <span>السودان</span></label>
+                    <label><input type="radio" name="q9" value="c"> <span>المكسيك</span></label>
+                    <label><input type="radio" name="q9" value="d"> <span>بيرو</span></label>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <p class="question-text">10. في أي قارة تقع دولة البرازيل؟</p>
+                <div class="options">
+                    <label><input type="radio" name="q10" value="a"> <span>أمريكا الجنوبية</span></label>
+                    <label><input type="radio" name="q10" value="b"> <span>أفريقيا</span></label>
+                    <label><input type="radio" name="q10" value="c"> <span>أمريكا الشمالية</span></label>
+                    <label><input type="radio" name="q10" value="d"> <span>أوروبا</span></label>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <p class="question-text">11. ما هو الرمز الكيميائي للذهب؟</p>
+                <div class="options">
+                    <label><input type="radio" name="q11" value="a"> <span>Go</span></label>
+                    <label><input type="radio" name="q11" value="b"> <span>Gd</span></label>
+                    <label><input type="radio" name="q11" value="c"> <span>Au</span></label>
+                    <label><input type="radio" name="q11" value="d"> <span>Ag</span></label>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <p class="question-text">12. كم تبلغ سرعة الضوء تقريباً في الفراغ؟</p>
+                <div class="options">
+                    <label><input type="radio" name="q12" value="a"> <span>150,000 كم/ثانية</span></label>
+                    <label><input type="radio" name="q12" value="b"> <span>300,000 كم/ثانية</span></label>
+                    <label><input type="radio" name="q12" value="c"> <span>500,000 كم/ثانية</span></label>
+                    <label><input type="radio" name="q12" value="d"> <span>1,000,000 كم/ثانية</span></label>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <p class="question-text">13. ما هو الغاز الذي تمتصه النباتات من الجو لعملية البناء الضوئي؟</p>
+                <div class="options">
+                    <label><input type="radio" name="q13" value="a"> <span>ثاني أكسيد الكربون</span></label>
+                    <label><input type="radio" name="q13" value="b"> <span>الأكسجين</span></label>
+                    <label><input type="radio" name="q13" value="c"> <span>النيتروجين</span></label>
+                    <label><input type="radio" name="q13" value="d"> <span>الهيدروجين</span></label>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <p class="question-text">14. كم عدد كواكب المجموعة الشمسية؟</p>
+                <div class="options">
+                    <label><input type="radio" name="q14" value="a"> <span>9</span></label>
+                    <label><input type="radio" name="q14" value="b"> <span>10</span></label>
+                    <label><input type="radio" name="q14" value="c"> <span>7</span></label>
+                    <label><input type="radio" name="q14" value="d"> <span>8</span></label>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <p class="question-text">15. ما هو الاسم الكيميائي للماء؟</p>
+                <div class="options">
+                    <label><input type="radio" name="q15" value="a"> <span>CO2</span></label>
+                    <label><input type="radio" name="q15" value="b"> <span>H2O</span></label>
+                    <label><input type="radio" name="q15" value="c"> <span>O2</span></label>
+                    <label><input type="radio" name="q15" value="d"> <span>NaCl</span></label>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <p class="question-text">16. ما هو العلم الذي يدرس الطقس والمناخ؟</p>
+                <div class="options">
+                    <label><input type="radio" name="q16" value="a"> <span>الجيولوجيا</span></label>
+                    <label><input type="radio" name="q16" value="b"> <span>البيولوجيا</span></label>
+                    <label><input type="radio" name="q16" value="c"> <span>الأرصاد الجوية (Meteorology)</span></label>
+                    <label><input type="radio" name="q16" value="d"> <span>الكيمياء</span></label>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <p class="question-text">17. ما هو "بيت الطاقة" في الخلية الحية؟</p>
+                <div class="options">
+                    <label><input type="radio" name="q17" value="a"> <span>الميتوكوندريا</span></label>
+                    <label><input type="radio" name="q17" value="b"> <span>النواة</span></label>
+                    <label><input type="radio" name="q17" value="c"> <span>الريبوسوم</span></label>
+                    <label><input type="radio" name="q17" value="d"> <span>الغشاء البلازمي</span></label>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <p class="question-text">18. ما هي القوة التي تجذب الأجسام نحو مركز الأرض؟</p>
+                <div class="options">
+                    <label><input type="radio" name="q18" value="a"> <span>الاحتكاك</span></label>
+                    <label><input type="radio" name="q18" value="b"> <span>القوة المغناطيسية</span></label>
+                    <label><input type="radio" name="q18" value="c"> <span>الطفو</span></label>
+                    <label><input type="radio" name="q18" value="d"> <span>الجاذبية</span></label>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <p class="question-text">19. ما هو أكبر عضو في جسم الإنسان؟</p>
+                <div class="options">
+                    <label><input type="radio" name="q19" value="a"> <span>الكبد</span></label>
+                    <label><input type="radio" name="q19" value="b"> <span>الجلد</span></label>
+                    <label><input type="radio" name="q19" value="c"> <span>الدماغ</span></label>
+                    <label><input type="radio" name="q19" value="d"> <span>القلب</span></label>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <p class="question-text">20. ما هو أقرب كوكب إلى الشمس؟</p>
+                <div class="options">
+                    <label><input type="radio" name="q20" value="a"> <span>عطارد</span></label>
+                    <label><input type="radio" name="q20" value="b"> <span>الزهرة</span></label>
+                    <label><input type="radio" name="q20" value="c"> <span>الأرض</span></label>
+                    <label><input type="radio" name="q20" value="d"> <span>المريخ</span></label>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <p class="question-text">21. من هو الفنان الذي رسم لوحة "الموناليزا"؟</p>
+                <div class="options">
+                    <label><input type="radio" name="q21" value="a"> <span>مايكل أنجلو</span></label>
+                    <label><input type="radio" name="q21" value="b"> <span>بيكاسو</span></label>
+                    <label><input type="radio" name="q21" value="c"> <span>ليوناردو دافنشي</span></label>
+                    <label><input type="radio" name="q21" value="d"> <span>فان جوخ</span></label>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <p class="question-text">22. في أي عام انتهت الحرب العالمية الثانية؟</p>
+                <div class="options">
+                    <label><input type="radio" name="q22" value="a"> <span>1918</span></label>
+                    <label><input type="radio" name="q22" value="b"> <span>1945</span></label>
+                    <label><input type="radio" name="q22" value="c"> <span>1939</span></label>
+                    <label><input type="radio" name="q22" value="d"> <span>1950</span></label>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <p class="question-text">23. من هو أول إنسان هبط على سطح القمر؟</p>
+                <div class="options">
+                    <label><input type="radio" name="q23" value="a"> <span>نيل أرمسترونج</span></label>
+                    <label><input type="radio" name="q23" value="b"> <span>يوري جاجارين</span></label>
+                    <label><input type="radio" name="q23" value="c"> <span>باز ألدرين</span></label>
+                    <label><input type="radio" name="q23" value="d"> <span>جون جلين</span></label>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <p class="question-text">24. ما هو اسم نظام الكتابة الذي استخدمه قدماء المصريين؟</p>
+                <div class="options">
+                    <label><input type="radio" name="q24" value="a"> <span>الكتابة المسمارية</span></label>
+                    <label><input type="radio" name="q24" value="b"> <span>الأبجدية الفينيقية</span></label>
+                    <label><input type="radio" name="q24" value="c"> <span>الأبجدية اللاتينية</span></label>
+                    <label><input type="radio" name="q24" value="d"> <span>الكتابة الهيروغليفية</span></label>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <p class="question-text">25. من هو الكاتب المسرحي الذي ألف "هاملت" و "روميو وجولييت"؟</p>
+                <div class="options">
+                    <label><input type="radio" name="q25" value="a"> <span>تشارلز ديكنز</span></label>
+                    <label><input type="radio" name="q25" value="b"> <span>ليو تولستوي</span></label>
+                    <label><input type="radio" name="q25" value="c"> <span>ويليام شكسبير</span></label>
+                    <label><input type="radio" name="q25" value="d"> <span>جورج أورويل</span></label>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <p class="question-text">26. أين نشأت الألعاب الأولمبية القديمة؟</p>
+                <div class="options">
+                    <label><input type="radio" name="q26" value="a"> <span>روما</span></label>
+                    <label><input type="radio" name="q26" value="b"> <span>اليونان</span></label>
+                    <label><input type="radio" name="q26" value="c"> <span>مصر</span></label>
+                    <label><input type="radio" name="q26" value="d"> <span>الصين</span></label>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <p class="question-text">27. ما هي الإمبراطورية التي أسسها جنكيز خان؟</p>
+                <div class="options">
+                    <label><input type="radio" name="q27" value="a"> <span>الإمبراطورية المغولية</span></label>
+                    <label><input type="radio" name="q27" value="b"> <span>الإمبراطورية العثمانية</span></label>
+                    <label><input type="radio" name="q27" value="c"> <span>الإمبراطورية الرومانية</span></label>
+                    <label><input type="radio" name="q27" value="d"> <span>الإمبراطورية الفارسية</span></label>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <p class="question-text">28. من هو مخترع الهاتف؟</p>
+                <div class="options">
+                    <label><input type="radio" name="q28" value="a"> <span>توماس إديسون</span></label>
+                    <label><input type="radio" name="q28" value="b"> <span>نيكولا تسلا</span></label>
+                    <label><input type="radio" name="q28" value="c"> <span>جولييلمو ماركوني</span></label>
+                    <label><input type="radio" name="q28" value="d"> <span>ألكسندر جراهام بيل</span></label>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <p class="question-text">29. ما هي المدينة الرومانية القديمة التي دمرها ثوران بركان فيزوف عام 79 م؟</p>
+                <div class="options">
+                    <label><input type="radio" name="q29" value="a"> <span>أثينا</span></label>
+                    <label><input type="radio" name="q29" value="b"> <span>روما</span></label>
+                    <label><input type="radio" name="q29" value="c"> <span>بومبي</span></label>
+                    <label><input type="radio" name="q29" value="d"> <span>قرطاج</span></label>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <p class="question-text">30. من هو أول رئيس للولايات المتحدة الأمريكية؟</p>
+                <div class="options">
+                    <label><input type="radio" name="q30" value="a"> <span>جورج واشنطن</span></label>
+                    <label><input type="radio" name="q30" value="b"> <span>أبراهام لينكولن</span></label>
+                    <label><input type="radio" name="q30" value="c"> <span>توماس جيفرسون</span></label>
+                    <label><input type="radio" name="q30" value="d"> <span>جون آدامز</span></label>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <p class="question-text">31. من هو مؤلف رواية "1984"؟</p>
+                <div class="options">
+                    <label><input type="radio" name="q31" value="a"> <span>ألدوس هكسلي</span></label>
+                    <label><input type="radio" name="q31" value="b"> <span>جورج أورويل</span></label>
+                    <label><input type="radio" name="q31" value="c"> <span>إرنست همنغواي</span></label>
+                    <label><input type="radio" name="q31" value="d"> <span>فيودور دوستويفسكي</span></label>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <p class="question-text">32. من رسم لوحة "ليلة النجوم" (The Starry Night)؟</p>
+                <div class="options">
+                    <label><input type="radio" name="q32" value="a"> <span>كلود مونيه</span></label>
+                    <label><input type="radio" name="q32" value="b"> <span>بابلو بيكاسو</span></label>
+                    <label><input type="radio" name="q32" value="c"> <span>سلفادور دالي</span></label>
+                    <label><input type="radio" name="q32" value="d"> <span>فنسنت فان جوخ</span></label>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <p class="question-text">33. ما هو اسم البطل الرئيسي في ملحمة "الأوديسة" لهوميروس؟</p>
+                <div class="options">
+                    <label><input type="radio" name="q33" value="a"> <span>أوديسيوس</span></label>
+                    <label><input type="radio" name="q33" value="b"> <span>أخيل</span></label>
+                    <label><input type="radio" name="q33" value="c"> <span>هيكتور</span></label>
+                    <label><input type="radio" name="q33" value="d"> <span>زيوس</span></label>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <p class="question-text">34. من هو مبتكر شخصية المحقق "شرلوك هولمز"؟</p>
+                <div class="options">
+                    <label><input type="radio" name="q34" value="a"> <span>أجاثا كريستي</span></label>
+                    <label><input type="radio" name="q34" value="b"> <span>إدغار آلان بو</span></label>
+                    <label><input type="radio" name="q34" value="c"> <span>آرثر كونان دويل</span></label>
+                    <label><input type="radio" name="q34" value="d"> <span>تشارلز ديكنز</span></label>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <p class="question-text">35. من هي مؤلفة رواية "كبرياء وتحامل" (Pride and Prejudice)؟</p>
+                <div class="options">
+                    <label><input type="radio" name="q35" value="a"> <span>الأخوات برونتي</span></label>
+                    <label><input type="radio" name="q35" value="b"> <span>جين أوستن</span></label>
+                    <label><input type="radio" name="q35" value="c"> <span>ماري شيلي</span></label>
+                    <label><input type="radio" name="q35" value="d"> <span>جورج إليوت</span></label>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <p class="question-text">36. ما هي عاصمة أستراليا؟</p>
+                <div class="options">
+                    <label><input type="radio" name="q36" value="a"> <span>سيدني</span></label>
+                    <label><input type="radio" name="q36" value="b"> <span>ملبورن</span></label>
+                    <label><input type="radio" name="q36" value="c"> <span>برزبين</span></label>
+                    <label><input type="radio" name="q36" value="d"> <span>كانبرا</span></label>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <p class="question-text">37. كم عدد الألوان الرئيسية في قوس قزح؟</p>
+                <div class="options">
+                    <label><input type="radio" name="q37" value="a"> <span>7</span></label>
+                    <label><input type="radio" name="q37" value="b"> <span>6</span></label>
+                    <label><input type="radio" name="q37" value="c"> <span>8</span></label>
+                    <label><input type="radio" name="q37" value="d"> <span>5</span></label>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <p class="question-text">38. ما هو الحيوان الذي يمثل شعار الصندوق العالمي للطبيعة (WWF)؟</p>
+                <div class="options">
+                    <label><input type="radio" name="q38" value="a"> <span>النمر</span></label>
+                    <label><input type="radio" name="q38" value="b"> <span>الباندا العملاقة</span></label>
+                    <label><input type="radio" name="q38" value="c"> <span>الدب القطبي</span></label>
+                    <label><input type="radio" name="q38" value="d"> <span>الفيل</span></label>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <p class="question-text">39. ما هي عملة دولة اليابان؟</p>
+                <div class="options">
+                    <label><input type="radio" name="q39" value="a"> <span>الوون</span></label>
+                    <label><input type="radio" name="q39" value="b"> <span>اليوان</span></label>
+                    <label><input type="radio" name="q39" value="c"> <span>الين</span></label>
+                    <label><input type="radio" name="q39" value="d"> <span>الدولار</span></label>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <p class="question-text">40. ما هي الرياضة التي تستخدم "الريشة" (Shuttlecock)؟</p>
+                <div class="options">
+                    <label><input type="radio" name="q40" value="a"> <span>تنس الريشة (البادمنتون)</span></label>
+                    <label><input type="radio" name="q40" value="b"> <span>التنس الأرضي</span></label>
+                    <label><input type="radio" name="q40" value="c"> <span>الاسكواش</span></label>
+                    <label><input type="radio" name="q40" value="d"> <span>تنس الطاولة</span></label>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <p class="question-text">41. كم عدد أضلاع الشكل السداسي؟</p>
+                <div class="options">
+                    <label><input type="radio" name="q41" value="a"> <span>5</span></label>
+                    <label><input type="radio" name="q41" value="b"> <span>6</span></label>
+                    <label><input type="radio" name="q41" value="c"> <span>7</span></label>
+                    <label><input type="radio" name="q41" value="d"> <span>8</span></label>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <p class="question-text">42. ما هي الشركة التي طورت نظام التشغيل "iOS"؟</p>
+                <div class="options">
+                    <label><input type="radio" name="q42" value="a"> <span>جوجل</span></label>
+                    <label><input type="radio" name="q42" value="b"> <span>مايكروسوفت</span></label>
+                    <label><input type="radio" name="q42" value="c"> <span>سامسونج</span></label>
+                    <label><input type="radio" name="q42" value="d"> <span>آبل</span></label>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <p class="question-text">43. من هي مؤلفة سلسلة كتب "هاري بوتر"؟</p>
+                <div class="options">
+                    <label><input type="radio" name="q43" value="a"> <span>سوزان كولنز</span></label>
+                    <label><input type="radio" name="q43" value="b"> <span>ستيفاني ماير</span></label>
+                    <label><input type="radio" name="q43" value="c"> <span>ج. ك. رولينج</span></label>
+                    <label><input type="radio" name="q43" value="d"> <span>أجاثا كريستي</span></label>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <p class="question-text">44. ما هو المكون الرئيسي في طبق الجواكامولي المكسيكي؟</p>
+                <div class="options">
+                    <label><input type="radio" name="q44" value="a"> <span>الأفوكادو</span></label>
+                    <label><input type="radio" name="q44" value="b"> <span>الطماطم</span></label>
+                    <label><input type="radio" name="q44" value="c"> <span>الفاصوليا</span></label>
+                    <label><input type="radio" name="q44" value="d"> <span>الذرة</span></label>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <p class="question-text">45. ما هو الجذر التربيعي للعدد 144؟</p>
+                <div class="options">
+                    <label><input type="radio" name="q45" value="a"> <span>11</span></label>
+                    <label><input type="radio" name="q45" value="b"> <span>12</span></label>
+                    <label><input type="radio" name="q45" value="c"> <span>13</span></label>
+                    <label><input type="radio" name="q45" value="d"> <span>14</span></label>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <p class="question-text">46. ما هي الدولة التي تشتهر بالبيتزا والباستا؟</p>
+                <div class="options">
+                    <label><input type="radio" name="q46" value="a"> <span>فرنسا</span></label>
+                    <label><input type="radio" name="q46" value="b"> <span>إسبانيا</span></label>
+                    <label><input type="radio" name="q46" value="c"> <span>اليونان</span></label>
+                    <label><input type="radio" name="q46" value="d"> <span>إيطاليا</span></label>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <p class="question-text">47. في أي مدينة أمريكية يقع جسر "جولدن جيت" (Golden Gate)؟</p>
+                <div class="options">
+                    <label><input type="radio" name="q47" value="a"> <span>سان فرانسيسكو</span></label>
+                    <label><input type="radio" name="q47" value="b"> <span>نيويورك</span></label>
+                    <label><input type="radio" name="q47" value="c"> <span>لوس أنجلوس</span></label>
+                    <label><input type="radio" name="q47" value="d"> <span>شيكاغو</span></label>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <p class="question-text">48. كم عدد اللاعبين في فريق كرة القدم (على أرض الملعب)؟</p>
+                <div class="options">
+                    <label><input type="radio" name="q48" value="a"> <span>9</span></label>
+                    <label><input type="radio" name="q48" value="b"> <span>10</span></label>
+                    <label><input type="radio" name="q48" value="c"> <span>11</span></label>
+                    <label><input type="radio" name="q48" value="d"> <span>12</span></label>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <p class="question-text">49. ما هو أسرع حيوان بري في العالم؟</p>
+                <div class="options">
+                    <label><input type="radio" name="q49" value="a"> <span>الأسد</span></label>
+                    <label><input type="radio" name="q49" value="b"> <span>الفهد (الشيتا)</span></label>
+                    <label><input type="radio" name="q49" value="c"> <span>الحصان</span></label>
+                    <label><input type="radio" name="q49" value="d"> <span>النعامة</span></label>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <p class="question-text">50. ما هي درجة غليان الماء بالمقياس المئوي (Celsius)؟</p>
+                <div class="options">
+                    <label><input type="radio" name="q50" value="a"> <span>90°C</span></label>
+                    <label><input type="radio" name="q50" value="b"> <span>50°C</span></label>
+                    <label><input type="radio" name="q50" value="c"> <span>100°C</span></label>
+                    <label><input type="radio" name="q50" value="d"> <span>120°C</span></label>
+                </div>
+            </div>
+            
+            <div class="question-block">
+                <p class="question-text">51. ما هو أصغر كوكب في مجموعتنا الشمسية؟</p>
+                <div class="options">
+                    <label><input type="radio" name="q51" value="a"> <span>عطارد</span></label>
+                    <label><input type="radio" name="q51" value="b"> <span>المريخ</span></label>
+                    <label><input type="radio" name="q51" value="c"> <span>بلوتو (كوكب قزم)</span></label>
+                    <label><input type="radio" name="q51" value="d"> <span>الأرض</span></label>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <p class="question-text">52. ما هي الدولة التي تُعرف بأنها "أرض الشمس المشرقة"؟</p>
+                <div class="options">
+                    <label><input type="radio" name="q52" value="a"> <span>الصين</span></label>
+                    <label><input type="radio" name="q52" value="b"> <span>كوريا الجنوبية</span></label>
+                    <label><input type="radio" name="q52" value="c"> <span>اليابان</span></label>
+                    <label><input type="radio" name="q52" value="d"> <span>فيتنام</span></label>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <p class="question-text">53. كم عدد القلوب التي يمتلكها الأخطبوط؟</p>
+                <div class="options">
+                    <label><input type="radio" name="q53" value="a"> <span>1</span></label>
+                    <label><input type="radio" name="q53" value="b"> <span>2</span></label>
+                    <label><input type="radio" name="q53" value="c"> <span>3</span></label>
+                    <label><input type="radio" name="q53" value="d"> <span>4</span></label>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <p class="question-text">54. ما هو أصل "تمثال الحرية" في نيويورك؟</p>
+                <div class="options">
+                    <label><input type="radio" name="q54" value="a"> <span>هدية من بريطانيا</span></label>
+                    <label><input type="radio" name="q54" value="b"> <span>هدية من فرنسا</span></label>
+                    <label><input type="radio" name="q54" value="c"> <span>صُنع في أمريكا</span></label>
+                    <label><input type="radio" name="q54" value="d"> <span>هدية من إسبانيا</span></label>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <p class="question-text">55. ما هي أكبر جزيرة في العالم؟</p>
+                <div class="options">
+                    <label><input type="radio" name="q55" value="a"> <span>أستراليا</span></label>
+                    <label><input type="radio" name="q55" value="b"> <span>جرينلاند</span></label>
+                    <label><input type="radio" name="q55" value="c"> <span>بورنيو</span></label>
+                    <label><input type="radio" name="q55" value="d"> <span>مدغشقر</span></label>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <p class="question-text">56. من هو مؤلف "البيان الشيوعي"؟</p>
+                <div class="options">
+                    <label><input type="radio" name="q56" value="a"> <span>فلاديمير لينين</span></label>
+                    <label><input type="radio" name="q56" value="b"> <span>آدم سميث</span></label>
+                    <label><input type="radio" name="q56" value="c"> <span>كارل ماركس وفريدريك إنجلز</span></label>
+                    <label><input type="radio" name="q56" value="d"> <span>ليون تروتسكي</span></label>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <p class="question-text">57. ما هي اللغة الرسمية في البرازيل؟</p>
+                <div class="options">
+                    <label><input type="radio" name="q57" value="a"> <span>الإسبانية</span></label>
+                    <label><input type="radio" name="q57" value="b"> <span>البرتغالية</span></label>
+                    <label><input type="radio" name="q57" value="c"> <span>الإنجليزية</span></label>
+                    <label><input type="radio" name="q57" value="d"> <span>البرازيلية</span></label>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <p class="question-text">58. ما هو العنصر الأكثر وفرة في قشرة الأرض؟</p>
+                <div class="options">
+                    <label><input type="radio" name="q58" value="a"> <span>الحديد</span></label>
+                    <label><input type="radio" name="q58" value="b"> <span>السيليكون</span></label>
+                    <label><input type="radio" name="q58" value="c"> <span>الأكسجين</span></label>
+                    <label><input type="radio" name="q58" value="d"> <span>الألومنيوم</span></label>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <p class="question-text">59. في أي عام تأسست شركة جوجل؟</p>
+                <div class="options">
+                    <label><input type="radio" name="q59" value="a"> <span>1998</span></label>
+                    <label><input type="radio" name="q59" value="b"> <span>2004</span></label>
+                    <label><input type="radio" name="q59" value="c"> <span>1995</span></label>
+                    <label><input type="radio" name="q59" value="d"> <span>2001</span></label>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <p class="question-text">60. ما هو الكوكب الذي يشتهر بحلقاته الكبيرة؟</p>
+                <div class="options">
+                    <label><input type="radio" name="q60" value="a"> <span>المشترى</span></label>
+                    <label><input type="radio" name="q60" value="b"> <span>أورانوس</span></label>
+                    <label><input type="radio" name="q60" value="c"> <span>نبتون</span></label>
+                    <label><input type="radio" name="q60" value="d"> <span>زحل</span></label>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <p class="question-text">61. كم عدد العظام في جسم الإنسان البالغ؟</p>
+                <div class="options">
+                    <label><input type="radio" name="q61" value="a"> <span>206</span></label>
+                    <label><input type="radio" name="q61" value="b"> <span>300</span></label>
+                    <label><input type="radio" name="q61" value="c"> <span>152</span></label>
+                    <label><input type="radio" name="q61" value="d"> <span>250</span></label>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <p class="question-text">62. ما هي عاصمة كندا؟</p>
+                <div class="options">
+                    <label><input type="radio" name="q62" value="a"> <span>تورنتو</span></label>
+                    <label><input type="radio" name="q62" value="b"> <span>فانكوفر</span></label>
+                    <label><input type="radio" name="q62" value="c"> <span>أوتاوا</span></label>
+                    <label><input type="radio" name="q62" value="d"> <span>مونتريال</span></label>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <p class="question-text">63. ما هو أصل رياضة الجودو؟</p>
+                <div class="options">
+                    <label><input type="radio" name="q63" value="a"> <span>الصين</span></label>
+                    <label><input type="radio" name="q63" value="b"> <span>اليابان</span></label>
+                    <label><input type="radio" name="q63" value="c"> <span>كوريا</span></label>
+                    <label><input type="radio" name="q63" value="d"> <span>تايلاند</span></label>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <p class="question-text">64. من هو مخترع شبكة الويب العالمية (WWW)؟</p>
+                <div class="options">
+                    <label><input type="radio" name="q64" value="a"> <span>بيل جيتس</span></label>
+                    <label><input type="radio" name="q64" value="b"> <span>ستيف جوبز</span></label>
+                    <label><input type="radio" name="q64" value="c"> <span>تيم بيرنرز لي</span></label>
+                    <label><input type="radio" name="q64" value="d"> <span>لارى بيدج</span></label>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <p class="question-text">65. ما هو المعدن السائل الوحيد في درجة حرارة الغرفة؟</p>
+                <div class="options">
+                    <label><input type="radio" name="q65" value="a"> <span>الزئبق</span></label>
+                    <label><input type="radio" name="q65" value="b"> <span>البروم</span></label>
+                    <label><input type="radio" name="q65" value="c"> <span>الغاليوم</span></label>
+                    <label><input type="radio" name="q65" value="d"> <span>الرصاص</span></label>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <p class="question-text">66. ما هي الدولة صاحبة أكبر عدد سكان في العالم؟</p>
+                <div class="options">
+                    <label><input type="radio" name="q66" value="a"> <span>الصين</span></label>
+                    <label><input type="radio" name="q66" value="b"> <span>الولايات المتحدة</span></label>
+                    <label><input type="radio" name="q66" value="c"> <span>الهند</span></label>
+                    <label><input type="radio" name="q66" value="d"> <span>إندونيسيا</span></label>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <p class="question-text">67. من هو أول من اكتشف البنسلين؟</p>
+                <div class="options">
+                    <label><input type="radio" name="q67" value="a"> <span>ماري كوري</span></label>
+                    <label><input type="radio" name="q67" value="b"> <span>لويس باستور</span></label>
+                    <label><input type="radio" name="q67" value="c"> <span>ألكسندر فليمنج</span></label>
+                    <label><input type="radio" name="q67" value="d"> <span>روبرت كوخ</span></label>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <p class="question-text">68. ما هو اسم أضخم كوكب في المجموعة الشمسية؟</p>
+                <div class="options">
+                    <label><input type="radio" name="q68" value="a"> <span>المشترى</span></label>
+                    <label><input type="radio" name="q68" value="b"> <span>زحل</span></label>
+                    <label><input type="radio" name="q68" value="c"> <span>نبتون</span></label>
+                    <label><input type="radio" name="q68" value="d"> <span>الأرض</span></label>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <p class="question-text">69. ما هي عاصمة روسيا؟</p>
+                <div class="options">
+                    <label><input type="radio" name="q69" value="a"> <span>سانت بطرسبرغ</span></label>
+                    <label><input type="radio" name="q69" value="b"> <span>كييف</span></label>
+                    <label><input type="radio" name="q69" value="c"> <span>موسكو</span></label>
+                    <label><input type="radio" name="q69" value="d"> <span>مينسك</span></label>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <p class="question-text">70. ما هو أطول حيوان في العالم؟</p>
+                <div class="options">
+                    <label><input type="radio" name="q70" value="a"> <span>الفيل الأفريقي</span></label>
+                    <label><input type="radio" name="q70" value="b"> <span>الزرافة</span></label>
+                    <label><input type="radio" name="q70" value="c"> <span>الحوت الأزرق</span></label>
+                    <label><input type="radio" name="q70" value="d"> <span>التمساح</span></label>
+                </div>
+            </div>
+            
+            <div class="question-block">
+                <p class="question-text">71. ما هي عاصمة الأرجنتين؟</p>
+                <div class="options">
+                    <label><input type="radio" name="q71" value="a"> <span>ريو دي جانيرو</span></label>
+                    <label><input type="radio" name="q71" value="b"> <span>بوينس آيرس</span></label>
+                    <label><input type="radio" name="q71" value="c"> <span>سنتياغو</span></label>
+                    <label><input type="radio" name="q71" value="d"> <span>ليما</span></label>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <p class="question-text">72. في أي رياضة يشتهر اللاعب "مايكل جوردان"؟</p>
+                <div class="options">
+                    <label><input type="radio" name="q72" value="a"> <span>كرة القدم</span></label>
+                    <label><input type="radio" name="q72" value="b"> <span>البيسبول</span></label>
+                    <label><input type="radio" name="q72" value="c"> <span>كرة السلة</span></label>
+                    <label><input type="radio" name="q72" value="d"> <span>التنس</span></label>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <p class="question-text">73. ما هو الغاز الذي يشكل معظم غلاف الأرض الجوي؟</p>
+                <div class="options">
+                    <label><input type="radio" name="q73" value="a"> <span>الأكسجين</span></label>
+                    <label><input type="radio" name="q73" value="b"> <span>الأرجون</span></label>
+                    <label><input type="radio" name="q73" value="c"> <span>ثاني أكسيد الكربون</span></label>
+                    <label><input type="radio" name="q73" value="d"> <span>النيتروجين</span></label>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <p class="question-text">74. ما هي القارة الوحيدة التي تقع في جميع أنصاف الكرة الأربعة؟</p>
+                <div class="options">
+                    <label><input type="radio" name="q74" value="a"> <span>آسيا</span></label>
+                    <label><input type="radio" name="q74" value="b"> <span>أفريقيا</span></label>
+                    <label><input type="radio" name="q74" value="c"> <span>أستراليا</span></label>
+                    <label><input type="radio" name="q74" value="d"> <span>أمريكا الجنوبية</span></label>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <p class="question-text">75. ما هي وحدة قياس المقاومة الكهربائية؟</p>
+                <div class="options">
+                    <label><input type="radio" name="q75" value="a"> <span>فولت</span></label>
+                    <label><input type="radio" name="q75" value="b"> <span>أمبير</span></label>
+                    <label><input type="radio" name="q75" value="c"> <span>أوم</span></label>
+                    <label><input type="radio" name="q75" value="d"> <span>واط</span></label>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <p class="question-text">76. ما هو الاسم العلمي للإنسان؟</p>
+                <div class="options">
+                    <label><input type="radio" name="q76" value="a"> <span>هومو إريكتوس</span></label>
+                    <label><input type="radio" name="q76" value="b"> <span>هومو سابينس</span></label>
+                    <label><input type="radio" name="q76" value="c"> <span>إنسان نياندرتال</span></label>
+                    <label><input type="radio" name="q76" value="d"> <span>هومو هابيليس</span></label>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <p class="question-text">77. ما هو أعمق محيط في العالم؟</p>
+                <div class="options">
+                    <label><input type="radio" name="q77" value="a"> <span>المحيط الهادئ</span></label>
+                    <label><input type="radio" name="q77" value="b"> <span>المحيط الأطلسي</span></label>
+                    <label><input type="radio" name="q77" value="c"> <span>المحيط الهندي</span></label>
+                    <label><input type="radio" name="q77" value="d"> <span>المحيط المتجمد الجنوبي</span></label>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <p class="question-text">78. ما هي الأداة المستخدمة لقياس الزلازل؟</p>
+                <div class="options">
+                    <label><input type="radio" name="q78" value="a"> <span>البارومتر</span></label>
+                    <label><input type="radio" name="q78" value="b"> <span>مقياس شدة الريح</span></label>
+                    <label><input type="radio" name="q78" value="c"> <span>الترمومتر</span></label>
+                    <label><input type="radio" name="q78" value="d"> <span>مقياس ريختر (السيزموجراف)</span></label>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <p class="question-text">79. من كان إله الحرب في الميثولوجيا الرومانية؟</p>
+                <div class="options">
+                    <label><input type="radio" name="q79" value="a"> <span>مارس</span></label>
+                    <label><input type="radio" name="q79" value="b"> <span>جوبيتر</span></label>
+                    <label><input type="radio" name="q79" value="c"> <span>أبولو</span></label>
+                    <label><input type="radio" name="q79" value="d"> <span>نبتون</span></label>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <p class="question-text">80. ما هي عاصمة تركيا؟</p>
+                <div class="options">
+                    <label><input type="radio" name="q80" value="a"> <span>اسطنبول</span></label>
+                    <label><input type="radio" name="q80" value="b"> <span>أنقرة</span></label>
+                    <label><input type="radio" name="q80" value="c"> <span>إزمير</span></label>
+                    <label><input type="radio" name="q80" value="d"> <span>أنطاليا</span></label>
+                </div>
+            </div>
+            
+             <div class="question-block">
+                <p class="question-text">81. ما هو اسم الجهاز الذي يحول الطاقة الضوئية إلى طاقة كهربائية؟</p>
+                <div class="options">
+                    <label><input type="radio" name="q81" value="a"> <span>المحرك</span></label>
+                    <label><input type="radio" name="q81" value="b"> <span>المولد</span></label>
+                    <label><input type="radio" name="q81" value="c"> <span>الخلية الشمسية</span></label>
+                    <label><input type="radio" name="q81" value="d"> <span>المكثف</span></label>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <p class="question-text">82. ما هي الدولة المعروفة باسم "بلاد الألف بحيرة"؟</p>
+                <div class="options">
+                    <label><input type="radio" name="q82" value="a"> <span>السويد</span></label>
+                    <label><input type="radio" name="q82" value="b"> <span>كندا</span></label>
+                    <label><input type="radio" name="q82" value="c"> <span>فنلندا</span></label>
+                    <label><input type="radio" name="q82" value="d"> <span>النرويج</span></label>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <p class="question-text">83. كم عدد لاعبي فريق كرة الطائرة داخل الملعب؟</p>
+                <div class="options">
+                    <label><input type="radio" name="q83" value="a"> <span>5</span></label>
+                    <label><input type="radio" name="q83" value="b"> <span>6</span></label>
+                    <label><input type="radio" name="q83" value="c"> <span>7</span></label>
+                    <label><input type="radio" name="q83" value="d"> <span>8</span></label>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <p class="question-text">84. ما هو أصل الكرواسان؟</p>
+                <div class="options">
+                    <label><input type="radio" name="q84" value="a"> <span>فرنسا</span></label>
+                    <label><input type="radio" name="q84" value="b"> <span>إيطاليا</span></label>
+                    <label><input type="radio" name="q84" value="c"> <span>النمسا</span></label>
+                    <label><input type="radio" name="q84" value="d"> <span>بلجيكا</span></label>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <p class="question-text">85. في أي مدينة يقع برج بيزا المائل؟</p>
+                <div class="options">
+                    <label><input type="radio" name="q85" value="a"> <span>روما</span></label>
+                    <label><input type="radio" name="q85" value="b"> <span>بيزا</span></label>
+                    <label><input type="radio" name="q85" value="c"> <span>فلورنسا</span></label>
+                    <label><input type="radio" name="q85" value="d"> <span>ميلانو</span></label>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <p class="question-text">86. ما هو الرمز الكيميائي للفضة؟</p>
+                <div class="options">
+                    <label><input type="radio" name="q86" value="a"> <span>Si</span></label>
+                    <label><input type="radio" name="q86" value="b"> <span>S</span></label>
+                    <label><input type="radio" name="q86" value="c"> <span>Ag</span></label>
+                    <label><input type="radio" name="q86" value="d"> <span>Au</span></label>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <p class="question-text">87. ما هو الكوكب الرابع بعداً عن الشمس؟</p>
+                <div class="options">
+                    <label><input type="radio" name="q87" value="a"> <span>الأرض</span></label>
+                    <label><input type="radio" name="q87" value="b"> <span>المريخ</span></label>
+                    <label><input type="radio" name="q87" value="c"> <span>المشترى</span></label>
+                    <label><input type="radio" name="q87" value="d"> <span>الزهرة</span></label>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <p class="question-text">88. ما هو أضخم حيوان يعيش على الأرض (وليس في الماء)؟</p>
+                <div class="options">
+                    <label><input type="radio" name="q88" value="a"> <span>فرس النهر</span></label>
+                    <label><input type="radio" name="q88" value="b"> <span>الفيل الأفريقي</span></label>
+                    <label><input type="radio" name="q88" value="c"> <span>وحيد القرن الأبيض</span></label>
+                    <label><input type="radio" name="q88" value="d"> <span>الزرافة</span></label>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <p class="question-text">89. كم عدد الدقائق في اليوم الواحد؟</p>
+                <div class="options">
+                    <label><input type="radio" name="q89" value="a"> <span>1440</span></label>
+                    <label><input type="radio" name="q89" value="b"> <span>2400</span></label>
+                    <label><input type="radio" name="q89" value="c"> <span>3600</span></label>
+                    <label><input type="radio" name="q89" value="d"> <span>1200</span></label>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <p class="question-text">90. ما هي عاصمة مصر؟</p>
+                <div class="options">
+                    <label><input type="radio" name="q90" value="a"> <span>الإسكندرية</span></label>
+                    <label><input type="radio" name="q90" value="b"> <span>الجيزة</span></label>
+                    <label><input type="radio" name="q90" value="c"> <span>القاهرة</span></label>
+                    <label><input type="radio" name="q90" value="d"> <span>الأقصر</span></label>
+                </div>
+            </div>
+            
+            <div class="question-block">
+                <p class="question-text">91. ما هي الدولة التي اخترعت الشاي؟</p>
+                <div class="options">
+                    <label><input type="radio" name="q91" value="a"> <span>الهند</span></label>
+                    <label><input type="radio" name="q91" value="b"> <span>الصين</span></label>
+                    <label><input type="radio" name="q91" value="c"> <span>اليابان</span></label>
+                    <label><input type="radio" name="q91" value="d"> <span>بريطانيا</span></label>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <p class="question-text">92. ما هي عملة المملكة المتحدة؟</p>
+                <div class="options">
+                    <label><input type="radio" name="q92" value="a"> <span>اليورو</span></label>
+                    <label><input type="radio" name="q92" value="b"> <span>الدولار</span></label>
+                    <label><input type="radio" name="q92" value="c"> <span>الجنيه الإسترليني</span></label>
+                    <label><input type="radio" name="q92" value="d"> <span>الفرنك</span></label>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <p class="question-text">93. أي من هذه المدن لم تكن عاصمة لروسيا؟</p>
+                <div class="options">
+                    <label><input type="radio" name="q93" value="a"> <span>موسكو</span></label>
+                    <label><input type="radio" name="q93" value="b"> <span>سانت بطرسبرغ</span></label>
+                    <label><input type="radio" name="q93" value="c"> <span>كييف</span></label>
+                    <label><input type="radio" name="q93" value="d"> <span>فلاديمير</span></label>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <p class="question-text">94. ما هو أكبر مفصل في جسم الإنسان؟</p>
+                <div class="options">
+                    <label><input type="radio" name="q94" value="a"> <span>الكتف</span></label>
+                    <label><input type="radio" name="q94" value="b"> <span>الكوع</span></label>
+                    <label><input type="radio" name="q94" value="c"> <span>الركبة</span></label>
+                    <label><input type="radio" name="q94" value="d"> <span>الورك</span></label>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <p class="question-text">95. ما هو الفيتامين الذي يتم إنتاجه عندما يتعرض الجلد لأشعة الشمس؟</p>
+                <div class="options">
+                    <label><input type="radio" name="q95" value="a"> <span>فيتامين C</span></label>
+                    <label><input type="radio" name="q95" value="b"> <span>فيتامين A</span></label>
+                    <label><input type="radio" name="q95" value="c"> <span>فيتامين D</span></label>
+                    <label><input type="radio" name="q95" value="d"> <span>فيتامين B12</span></label>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <p class="question-text">96. ما هي عاصمة إسبانيا؟</p>
+                <div class="options">
+                    <label><input type="radio" name="q96" value="a"> <span>برشلونة</span></label>
+                    <label><input type="radio" name="q96" value="b"> <span>مدريد</span></label>
+                    <label><input type="radio" name="q96" value="c"> <span>فالنسيا</span></label>
+                    <label><input type="radio" name="q96" value="d"> <span>إشبيلية</span></label>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <p class="question-text">97. ما هو الاسم الشائع لمركب "كلوريد الصوديوم"؟</p>
+                <div class="options">
+                    <label><input type="radio" name="q97" value="a"> <span>السكر</span></label>
+                    <label><input type="radio" name="q97" value="b"> <span>الخل</span></label>
+                    <label><input type="radio" name="q97" value="c"> <span>صودا الخبز</span></label>
+                    <label><input type="radio" name="q97" value="d"> <span>ملح الطعام</span></label>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <p class="question-text">98. من هو مؤلف كتاب "مقدمة ابن خلدون"؟</p>
+                <div class="options">
+                    <label><input type="radio" name="q98" value="a"> <span>ابن سينا</span></label>
+                    <label><input type="radio" name="q98" value="b"> <span>ابن خلدون</span></label>
+                    <label><input type="radio" name="q98" value="c"> <span>الفارابي</span></label>
+                    <label><input type="radio" name="q98" value="d"> <span>ابن رشد</span></label>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <p class="question-text">99. أي محيط يفصل بين أوروبا وأمريكا؟</p>
+                <div class="options">
+                    <label><input type="radio" name="q99" value="a"> <span>المحيط الهادئ</span></label>
+                    <label><input type="radio" name="q99" value="b"> <span>المحيط الهندي</span></label>
+                    <label><input type="radio" name="q99" value="c"> <span>المحيط الأطلسي</span></label>
+                    <label><input type="radio" name="q99" value="d"> <span>المحيط المتجمد الشمالي</span></label>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <p class="question-text">100. ما هو عدد الأيام في شهر فبراير في السنة الكبيسة؟</p>
+                <div class="options">
+                    <label><input type="radio" name="q100" value="a"> <span>28</span></label>
+                    <label><input type="radio" name="q100" value="b"> <span>29</span></label>
+                    <label><input type="radio" name="q100" value="c"> <span>30</span></label>
+                    <label><input type="radio" name="q100" value="d"> <span>31</span></label>
+                </div>
+            </div>
+
+            <button type="submit" class="submit-btn">إنهاء الاختبار وعرض النتيجة</button>
+        </form>
+
+        <div id="result"></div>
+    </div>
+
+    <script>
+    // === بداية كود جافاسكريبت JavaScript ===
+
+    // 1. تعريف الإجابات الصحيحة
+    const correctAnswers = {
+        q1: 'c',
+        q2: 'b',
+        q3: 'd',
+        q4: 'a',
+        q5: 'a',
+        q6: 'b',
+        q7: 'd',
+        q8: 'c',
+        q9: 'b',
+        q10: 'a',
+        q11: 'c',
+        q12: 'b',
+        q13: 'a',
+        q14: 'd',
+        q15: 'b',
+        q16: 'c',
+        q17: 'a',
+        q18: 'd',
+        q19: 'b',
+        q20: 'a',
+        q21: 'c',
+        q22: 'b',
+        q23: 'a',
+        q24: 'd',
+        q25: 'c',
+        q26: 'b',
+        q27: 'a',
+        q28: 'd',
+        q29: 'c',
+        q30: 'a',
+        q31: 'b',
+        q32: 'd',
+        q33: 'a',
+        q34: 'c',
+        q35: 'b',
+        q36: 'd',
+        q37: 'a',
+        q38: 'b',
+        q39: 'c',
+        q40: 'a',
+        q41: 'b',
+        q42: 'd',
+        q43: 'c',
+        q44: 'a',
+        q45: 'b',
+        q46: 'd',
+        q47: 'a',
+        q48: 'c',
+        q49: 'b',
+        q50: 'c',
+        q51: 'a',
+        q52: 'c',
+        q53: 'c',
+        q54: 'b',
+        q55: 'b',
+        q56: 'c',
+        q57: 'b',
+        q58: 'c',
+        q59: 'a',
+        q60: 'd',
+        q61: 'a',
+        q62: 'c',
+        q63: 'b',
+        q64: 'c',
+        q65: 'a',
+        q66: 'c',
+        q67: 'c',
+        q68: 'a',
+        q69: 'c',
+        q70: 'b',
+        q71: 'b',
+        q72: 'c',
+        q73: 'd',
+        q74: 'b',
+        q75: 'c',
+        q76: 'b',
+        q77: 'a',
+        q78: 'd',
+        q79: 'a',
+        q80: 'b',
+        q81: 'c',
+        q82: 'c',
+        q83: 'b',
+        q84: 'c',
+        q85: 'b',
+        q86: 'c',
+        q87: 'b',
+        q88: 'b',
+        q89: 'a',
+        q90: 'c',
+        q91: 'b',
+        q92: 'c',
+        q93: 'c',
+        q94: 'c',
+        q95: 'c',
+        q96: 'b',
+        q97: 'd',
+        q98: 'b',
+        q99: 'c',
+        q100: 'b'
+    };
+
+    // 2. الوصول إلى عناصر HTML
+    const quizForm = document.getElementById('quiz-form');
+    const resultDiv = document.getElementById('result');
+
+    // 3. إضافة حدث عند الضغط على زر "إنهاء الاختبار"
+    quizForm.addEventListener('submit', function(event) {
+        event.preventDefault(); // منع السلوك الافتراضي للنموذج (إعادة تحميل الصفحة)
+
+        let score = 0;
+        const totalQuestions = Object.keys(correctAnswers).length;
+
+        // المرور على كل سؤال للتحقق من إجابته
+        for (const question in correctAnswers) {
+            // البحث عن الإجابة التي اختارها المستخدم لهذا السؤال
+            const userAnswer = document.querySelector(`input[name="${question}"]:checked`);
+            
+            // إذا اختار المستخدم إجابة
+            if (userAnswer) {
+                // إذا كانت إجابته تطابق الإجابة الصحيحة
+                if (userAnswer.value === correctAnswers[question]) {
+                    score++; // زيادة النتيجة
+                }
+            }
+        }
+
+        // 4. عرض النتيجة النهائية
+        resultDiv.innerHTML = `نتيجتك هي: ${score} من ${totalQuestions}`;
+
+        // إضافة تنسيق للنتيجة بناءً على الدرجة
+        if (score >= totalQuestions * 0.8) { // نتيجة ممتازة (80% أو أكثر)
+             resultDiv.style.backgroundColor = '#d4edda';
+             resultDiv.style.color = '#155724';
+        } else if (score >= totalQuestions * 0.5) { // نتيجة جيدة (50% أو أكثر)
+            resultDiv.style.backgroundColor = '#fff3cd';
+            resultDiv.style.color = '#856404';
+        } else { // نتيجة ضعيفة (أقل من 50%)
+            resultDiv.style.backgroundColor = '#f8d7da';
+            resultDiv.style.color = '#721c24';
+        }
+        
+        // الانتقال إلى أعلى الصفحة لرؤية النتيجة بوضوح
+        window.scrollTo(0, 0);
+    });
+
+    // === نهاية كود جافاسكريبت JavaScript ===
+    </script>
+
+</body>
+</html>
